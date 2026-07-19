@@ -1,6 +1,6 @@
 # MgHtinLinn/-
 
-Welcome! This repository hosts a personal collection of essays, reflections, and commentary written by **HtinLinn@MRDA@BNRA**, published through the GitHub [Wiki](../../wiki) feature rather than as source code.
+Welcome! This repository hosts a personal collection of essays, reflections, and commentary written by [**HtinLinn@MRDA@BNRA**](https://en.wikipedia.org/wiki/Myanmar_Royal_Dragon_Army), published through the GitHub [Wiki](../../wiki) feature rather than as source code.
 
 ## About
 
